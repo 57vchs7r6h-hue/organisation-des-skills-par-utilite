@@ -1,0 +1,7 @@
+executive-deck
+Made by genspark-ai: https://github.com/genspark-ai/genoffice
+Version: 2fe04a9e3ec7568f3bf1e4a31a35702b47e47e02
+Licence: Apache-2.0
+Listed at https://charliehills.ai/skills/genspark-ai/executive-deck
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

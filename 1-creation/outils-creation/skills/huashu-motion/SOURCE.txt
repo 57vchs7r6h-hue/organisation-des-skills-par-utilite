@@ -1,0 +1,7 @@
+huashu-motion
+Made by alchaincyf: https://github.com/alchaincyf/huashu-motion
+Version: eae3d7ff7195b03eba2c386e9c5f163696abc28e
+Licence: MIT
+Listed at https://charliehills.ai/skills/alchaincyf/huashu-motion
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed; npm version pinned, signature off, update check removed.

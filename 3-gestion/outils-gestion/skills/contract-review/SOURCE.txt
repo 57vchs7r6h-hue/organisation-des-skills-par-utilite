@@ -1,0 +1,7 @@
+contract-review
+Made by anthropics: https://github.com/anthropics/knowledge-work-plugins
+Version: cda82fc853026cda5cfac488ea6d931cf5c89859
+Licence: Apache-2.0
+Listed at https://charliehills.ai/skills/anthropics/contract-review
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

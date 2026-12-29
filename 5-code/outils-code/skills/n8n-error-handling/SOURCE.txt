@@ -1,0 +1,7 @@
+n8n-error-handling
+Made by czlonkowski: https://github.com/czlonkowski/n8n-skills
+Version: f370a6c7085e52ed9749c53820ff495584ecfbf2
+Licence: MIT
+Listed at https://charliehills.ai/skills/czlonkowski/n8n-error-handling
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

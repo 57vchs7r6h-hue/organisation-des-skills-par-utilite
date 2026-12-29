@@ -1,0 +1,7 @@
+product-description-generator
+Made by nexscope-ai: https://github.com/nexscope-ai/eCommerce-Skills
+Version: 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a
+Licence: MIT
+Listed at https://charliehills.ai/skills/nexscope-ai/product-description-generator
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed; author promotion removed.

@@ -1,0 +1,7 @@
+video
+Made by coreyhaines31: https://github.com/coreyhaines31/marketingskills
+Version: 52e78c716af775e50b80f72025413872aa0b09b5
+Licence: MIT
+Listed at https://charliehills.ai/skills/coreyhaines31/video
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

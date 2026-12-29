@@ -1,0 +1,7 @@
+compliance-audit
+Made by jeremylongshore: https://github.com/jeremylongshore/tons-of-skills-marketplace
+Version: 29537ea52efe29c89ff9f0b7ddb377bc28f7b0ed
+Licence: MIT
+Listed at https://charliehills.ai/skills/jeremylongshore/compliance-audit
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

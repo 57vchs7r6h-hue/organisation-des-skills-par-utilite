@@ -1,0 +1,7 @@
+ponytail-audit
+Made by DietrichGebert: https://github.com/DietrichGebert/ponytail
+Version: c01848810e995f356b91dfcf5d1d24fa8c5dda67
+Licence: MIT
+Listed at https://charliehills.ai/skills/dietrichgebert/ponytail-audit
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

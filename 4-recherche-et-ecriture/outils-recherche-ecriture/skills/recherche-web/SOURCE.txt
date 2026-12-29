@@ -1,0 +1,7 @@
+deep-research
+Made by bytedance: https://github.com/bytedance/deer-flow
+Version: 399b0f1881f0317c8a08b7831021b670cdf57bc7
+Licence: MIT
+Listed at https://charliehills.ai/skills/bytedance/deep-research
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed; renamed recherche-web.

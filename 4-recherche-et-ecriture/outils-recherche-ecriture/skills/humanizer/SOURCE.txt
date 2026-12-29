@@ -1,0 +1,7 @@
+humanizer
+Made by blader: https://github.com/blader/humanizer
+Version: 772ddef05eaca885ea74a24eb3ff56c96a200a3b
+Licence: MIT
+Listed at https://charliehills.ai/skills/blader/humanizer
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

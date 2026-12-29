@@ -1,0 +1,7 @@
+audit-xls
+Made by anthropics: https://github.com/anthropics/financial-services
+Version: 18162e3e891fc005e5e44523e392e73a1a202da8
+Licence: Apache-2.0
+Listed at https://charliehills.ai/skills/anthropics/audit-xls
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

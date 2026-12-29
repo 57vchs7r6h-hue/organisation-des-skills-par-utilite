@@ -1,0 +1,7 @@
+diagram-maker
+Made by openclaw: https://github.com/openclaw/openclaw
+Version: 0cafb70cd4504ed44b72feb1b3979053b96c0353
+Licence: MIT
+Listed at https://charliehills.ai/skills/openclaw/diagram-maker
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

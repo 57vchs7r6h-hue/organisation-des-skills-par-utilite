@@ -1,0 +1,7 @@
+literature-review
+Made by K-Dense-AI: https://github.com/K-Dense-AI/scientific-agent-skills
+Version: e4e38c16181e688f379e7fbe287a9fae882b447d
+Licence: MIT
+Listed at https://charliehills.ai/skills/k-dense-ai/literature-review
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

@@ -1,0 +1,7 @@
+hiring-scorecard
+Made by OneWave-AI: https://github.com/OneWave-AI/claude-skills
+Version: 57e9c62bc97c0e941c79811f2a460bcb109bfa72
+Licence: MIT
+Listed at https://charliehills.ai/skills/onewave-ai/hiring-scorecard
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

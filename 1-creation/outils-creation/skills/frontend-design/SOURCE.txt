@@ -1,0 +1,7 @@
+frontend-design
+Made by anthropics: https://github.com/anthropics/skills
+Version: 719bc4d770751e89b8937629f83a2f87bcdef070
+Licence: Apache-2.0
+Listed at https://charliehills.ai/skills/anthropics/frontend-design
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

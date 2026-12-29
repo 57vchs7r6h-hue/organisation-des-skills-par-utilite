@@ -1,0 +1,7 @@
+linkedin-content
+Made by alirezarezvani: https://github.com/alirezarezvani/claude-skills
+Version: 40b19f35dbeb989f87fae219f700cbc7af635a61
+Licence: MIT
+Listed at https://charliehills.ai/skills/alirezarezvani/linkedin-content
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

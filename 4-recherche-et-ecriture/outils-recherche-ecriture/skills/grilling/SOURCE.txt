@@ -1,0 +1,7 @@
+grilling
+Made by mattpocock: https://github.com/mattpocock/skills
+Version: 688f28b1fffc493a91d0d92f4a41ec1a8a853194
+Licence: MIT
+Listed at https://charliehills.ai/skills/mattpocock/grilling
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

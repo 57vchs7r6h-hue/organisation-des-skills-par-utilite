@@ -1,0 +1,7 @@
+newsworthiness-check
+Made by elvisun: https://github.com/elvisun/newsjack
+Version: 48e6e82083657ef140d86a1e276e58d541c42bfe
+Licence: MIT
+Listed at https://charliehills.ai/skills/elvisun/newsworthiness-check
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.

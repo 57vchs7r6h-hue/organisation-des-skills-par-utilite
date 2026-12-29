@@ -1,0 +1,7 @@
+csv-data-visualizer
+Made by ailabs-393: https://github.com/ailabs-393/ai-labs-claude-skills
+Version: 1a12bc7aadcc7b211f77a7455db454b77a71f827
+Licence: MIT
+Listed at https://charliehills.ai/skills/ailabs-393/csv-data-visualizer
+
+Modified: French description and priority rules added to SKILL.md; test and packaging files removed.
